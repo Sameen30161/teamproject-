@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EduLibrary | Feedback</title>
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">EduLibrary</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Welcome</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a class="active" href="feedback.html">Feedback</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+</nav>
+
+<section class="feedback-section">
+    <h1>Submit Your Feedback</h1>
+    <form class="feedback-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email (optional)">
+
+        <p>What did you like about EduLibrary?</p>
+        <label><input type="checkbox" name="like" value="resources"> Resources</label>
+        <label><input type="checkbox" name="like" value="features"> Features</label>
+        <label><input type="checkbox" name="like" value="ui"> User Interface</label>
+        <label><input type="checkbox" name="like" value="support"> Support</label>
+
+        <p>Rate your experience:</p>
+        <div class="stars">
+            <input type="radio" id="star5" name="rating" value="5"><label for="star5">&#9733;</label>
+            <input type="radio" id="star4" name="rating" value="4"><label for="star4">&#9733;</label>
+            <input type="radio" id="star3" name="rating" value="3"><label for="star3">&#9733;</label>
+            <input type="radio" id="star2" name="rating" value="2"><label for="star2">&#9733;</label>
+            <input type="radio" id="star1" name="rating" value="1"><label for="star1">&#9733;</label>
+        </div>
+
+        
+
+        <textarea placeholder="Your Feedback..." required></textarea>
+        
+
+        <button class="btn">Submit</button>
+    </form>
+</section>
+
+<footer>© 2025 EduLibrary | FEDF Mini Project</footer>
+
+</body>
+</html>
